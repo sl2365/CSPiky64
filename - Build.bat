@@ -23,7 +23,7 @@ set "PROJECT_ROOT=%~dp0"
 set "SOURCE_DIR=%PROJECT_ROOT%source"
 set "BUILD_DIR=%PROJECT_ROOT%build"
 set "DIST_DIR=%PROJECT_ROOT%dist"
-set "CMAKE_EXE=%PROJECT_ROOT%..\_Tools\cmake\_4.4.2\bin\cmake.exe"
+set "CMAKE_EXE=%PROJECT_ROOT%..\_Tools\cmake\_4.5.1\bin\cmake.exe"
 set "JUCE_CMAKE=%PROJECT_ROOT%..\_Tools\JUCE\_9.0.4\CMakeLists.txt"
 set "BUNDLE_BINARY=%BUILD_DIR%\CSPiky64_artefacts\Release\VST3\CSPiky64.vst3\Contents\x86_64-win\CSPiky64.vst3"
 set "FINAL_PLUGIN=%DIST_DIR%\CSPiky64.vst3"
@@ -134,7 +134,7 @@ exit /b 0
 :missing_cmake
 echo.
 echo BUILD FAILED
-echo   - FAIL: CMake 4.4.2 was not found
+echo   - FAIL: CMake 4.5.1 was not found
 echo.
 echo Expected:
 echo   %CMAKE_EXE%
