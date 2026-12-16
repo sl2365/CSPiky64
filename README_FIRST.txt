@@ -657,7 +657,7 @@ The folders should look like this:
   Your working folder
     _Tools
       cmake
-        _4.4.2
+        _4.5.1
       JUCE
         _9.0.4
     CSPiky64
